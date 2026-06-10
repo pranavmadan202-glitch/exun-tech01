@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waitlist - ExunTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2 class="logo">ExunTech</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="waitlist.html">Waitlist</a></li>
+        <li><a href="news.html">Tech News</a></li>
+    </ul>
+</nav>
+
+<h1 class="page-title">Join Our Waitlist</h1>
+
+<form onsubmit="waitlistForm(event)">
+
+    <input
+        type="email"
+        id="waitlistEmail"
+        placeholder="Enter Your Email"
+        required>
+
+    <label class="radio-label">
+        <input
+            type="radio"
+            name="updates"
+            value="Yes"
+            checked>
+        Yes, I would like to receive updates.
+    </label>
+
+    <button type="submit">
+        Join Waitlist
+    </button>
+
+</form>
+
+<script>
+
+function waitlistForm(event){
+
+    event.preventDefault();
+
+    const email =
+    document.getElementById("waitlistEmail").value;
+
+    alert(
+        "Successfully Joined The Waitlist!\n\n" +
+        "Email: " + email +
+        "\nNotifications: Enabled"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
